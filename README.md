@@ -1,4 +1,4 @@
-# 🌟 Landing Page – Associação Viva Luz (AVL)
+#Landing Page – Associação Viva Luz (AVL)
 
 Este repositório contém o desenvolvimento de uma **Landing Page institucional** para a **ONG Associação Viva Luz (AVL)**, localizada em **São Roque – SP**.
 
