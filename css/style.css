@@ -1,408 +1,508 @@
-@charset "UTF-8";
-nav{
-    background-color: #02a3d9;
-    max-height: 17%;
-    min-height: 90px;
-    min-width: 101%;
-    margin-top: -1%;
-    margin-left: -1%;
-    margin-right: -1%;
-    position: fixed;
-    z-index: 1000;
+/* Import Google Fonts - Original List */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@1,18..144,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital@1&family=Playwrite+AU+NSW:wght@100..400&display=swap');
+
+/* Color Variables */
+:root {
+    --primary-color: #02a3d9;
+    --primary-hover: #137299;
+    --secondary-bg: #bcE2ef;
+    --dark-accent: #135a72;
+    --white: #ffffff;
+    --transition-speed: 0.3s;
 }
-nav ul li{
-    display: inline;
-    font-size: 30px;
-    float: left;
-    margin: 1.5% 1% 0 1%;
+
+html {
+    scroll-behavior: smooth;
 }
-nav ul li a{
-    color: #bcE2ef;
-    padding: 4px 8px;
-    border-radius: 5px;
-    text-decoration: none;
-}
-nav ul li a:hover {
-    color: #ffffff;
-    background-color: #137299;
-}
-nav img{
-    float: left;
-    margin-left: 2%;
-    margin-top: 0.8%;
-    margin-bottom: 0.5%;
-    margin-right: 12%;
-    border-radius: 75px;
-}
-h1, h2, .pmeio{
-    text-align: center;
-}
-article h1 {
+
+/* Base Styles */
+body {
     position: relative;
-    top: -50px;
-}
-article img{
-    border-radius: 75px;
-    margin-left: 18.5%;
-    position: relative;
-    top: -30px;
-}
-article, section{
-    width: 85%;
-    background-color: #ffffff;
-    margin: auto;
-    margin-bottom: 5%;
-    padding: 0 4% 0 4%;
-    border-radius: 75px;
+    background-color: var(--secondary-bg);
+    font-family: "Lora", serif;
+    font-weight: 500;
+    color: #333333;
+    overflow-x: hidden;
 }
 
-body{
-    background-color: #bcE2ef;
-}
-
-form{
-    background-color: #01A2D8;
-    padding: 20px;
-    display: flex;
-    width: 35%;
-    flex-direction: column;
-    align-items: end;
-    border-right: solid 10px #135a72;
-    border-bottom: solid 15px #135a72;
-    border-radius: 75px;
-    padding-right: 5%;
-    padding-top: 6%;
-}
-button{
-    border-radius: 75px;
-    height: 60px;
-    width: 150px;
-    align-self: center;
-    margin-left: 15%;
-    margin-top: 4%;
-    font-size: 175%;
-    border-right: solid 8px #000000;
-    border-bottom: solid 8px #000000;
-}
-button:hover{
-    background-color: #137299;
-    color: #bcE2ef;
-    font-weight: bolder;
-    border-radius: 75px;
-    border-right: solid 11px #01A2D8;
-    border-bottom: solid 11px #01A2D8;
-}
-label{
-    font-size: 25px;
-    padding-top: 2%;
-}
-input{
-    height: 80%;
-}
-
-/* Classes */
-
-/* ----------------------------------- */
-/* Roberto */
-/* espaçamento do topo da página para abrigar o nav */
-.home{
-    margin-top: 13%;
-    padding-top: 5%;
-}
-/* espaçamento acima do titúlo */
-.paginas{
-    padding-top: 3%;
-}
-/* quebra de páginas */
-.vazio{
-    width: 95%;
-    height: 100px; 
-    background-color: #ffffff;
-}
-.container{
-    display: flex;
-    align-items: space-between;
-    gap: 15%;
-    max-width: 75%;
-    margin-left: 13%;
-}
-.container img{
-    border-radius: 75px;
-}
-.container2{
-    display: flex;
-    align-items: space-between;
-    gap: 40%;
-    max-width: 100%;
-    margin: 0 30%;
-}
-.container2 a{
-    text-decoration: none;
-}
-.container2 b{
-    font-size: 35px;
-}
-.container2 .facebook{
-    background-color: #1877F2;
-    border-radius: 100px;
-}
-.container2 .facebook b{
-    color: #1877F2;
-    background-color: #ffffff;
-}
-.container2 .facebook :hover{
-    color: #ffffff;
-    background-color: #1877F2;
-}
-.container2 .instagram{
-    background-color: #d62976;
-    border-radius: 15px;
-}
-.container2 .instagram b{
-    color: #d62976;
-    background-color: #ffffff;
-}
-.container2 .instagram :hover{
-    color: #ffffff;
-    background-color: #d62976;
-}
-
-/* tag para corrigir o espaçamento entre o titulo e o nav da página contribua e página home*/
-.espaco{
-    width: 95%;
-    height: 100px; 
-    background-color: #bcE2ef;
-}
-.navpg{
-    height: 1px;
-}
-h3{
-    text-align: center;
-    padding-top: 2%;
-}
-
-/* ----------------------------------- */
-/* TABELA: RAFAEL */
-
-table{
-    width: 90%; 
-    height: 20em;
-    margin: 0 auto; 
-    border-collapse: collapse;
-    text-align: center;
-    border: solid 2px #000000;
-}
-
-tr, td, th{
-    border: solid 2px
-}
-
-th{
-    height: 20%;
-    background-color: #02a3d9;
-    color: #bcE2ef;
-    border: solid 2px hwb(0 0% 100%);
-}
-
-.programacao_tabela{
-    width: 20;
-    margin: 1%;
-    background-color: #02a3d9;
-    color: #bcE2ef;
-    border: solid 2px hwb(0 0% 100%);
-}
-
- .campo_tabela{
-    width: 20%;
-    padding: 2%;
-    height: 20%;
-    background-color:#bcE2ef ;
- }
-
-
- /* ---------------------------------------------- */
- /* EQUIPE: RAFAEL */
-
- .imagens_equipe{
-    display: flex;
-    flex: row wrap;
-    justify-content: space-around;
- }
-
- .membros{
-    flex: column wrap;
-
- }
-
- .membros p{
-    text-align: center;
- }
-
- .membros img{
-    border-radius: 150px;
- }
-
- /* ---------------------------------------------------- */
- /* Footer: Rafael */
-
- footer{
-    background-color: #01A2D8;
-    width: 102%;
-    margin-bottom: -5%;
-    padding-top: 1%;
-    min-height: 25px;
- }
-
- footer img{
-    border-radius: 20%;
- }
-
- .informacoes_footer{
-    display: flex;
-    flex: row wrap;
-    justify-content: center ;
- }
-
-
- /*---------------------------------------------------*/
-
-
- /*---------------------------------------------------*/
- /*Página Homenagem*/
-
- /* ================= HOMENAGEM ================= */
-
-#homenagem {
-    display: flex;
-    flex-direction: column;
-    gap: 3rem;
-}
-
-/* título */
-#titulo-homenagem {
-    text-align: center;
-    font-size: 2.2rem;
-    margin-top: 2rem;
-}
-
-/* layout em duas colunas */
-#homenagem-conteudo {
-    display: flex;
-    gap: 4rem;
-    align-items: flex-start;
-}
-
-/* texto da homenagem */
-#sectionTextoHomenagem {
-    flex: 2;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#sectionTextoHomenagem figure img {
-    max-width: 100%;
-    border-radius: 30px;
-}
-
-#sectionTextoHomenagem p {
-    margin-top: 1.5rem;
-    text-align: justify;
-}
-
-/* imagens laterais */
-#sectionImagemLado {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#sectionImagemLado img {
-    max-width: 100%;
-    border-radius: 30px;
-    width: 100% ;
-    max-width: 360px;
-    height: auto;
-}
-
-#sectionImagemLado h4 {
-    margin-top: 1rem;
-    margin-bottom: 3rem;
-    text-align: center;
-    font-size: 1.1rem;
-}
-
-/* responsivo */
-@media (max-width: 900px) {
-    #homenagem-conteudo {
-        flex-direction: column;
-    }
-}
-
-/* ===== AJUSTE DE TAMANHO DAS IMAGENS – HOMENAGEM ===== */
-
-/* imagem grande da homenagem (grupo) */
-#sectionTextoHomenagem img {
-    width: 100%;
-    max-width: 600px;
-    height: auto;
-}
-
-/* imagens das homenageadas (lado direito) */
-#sectionImagemLado img {
-    width: 100%;
-    /* max-width: 800px; */
-    height: auto;
-}
-
-
-  /*---------------------------------------------------*/
- /*Tipografia*/
-
+/* Typography - Maintained Fonts and Styles */
 h1 {
     font-family: "Merriweather", serif;
-    font-optical-sizing: auto;
     font-weight: 600;
     font-style: italic;
-    font-variation-settings:
-        "wdth" 100;
+    color: var(--primary-color);
 }
 
-
-h2 {
+h2, h3 {
     font-family: "Elms Sans", sans-serif;
-    font-optical-sizing: auto;
     font-weight: 600;
     font-style: italic;
-}
-
-h3{
-    font-family: "Elms Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: italic;
+    color: var(--primary-color);
 }
 
 p {
-  font-family: "Lora", serif;
-  font-optical-sizing: auto;
-  font-weight: 500;
-  font-style: normal
+    font-family: "Lora", serif;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.8;
 }
 
-/* Contribua */
-.qrcode{
-    padding-left: 38%;
+.text-justify {
+    text-align: justify;
 }
-.qrcodeimg{
-    border-radius: 10%;
-}
-
 
 #fraseMotivadora {
-  font-family: "Playwrite AU NSW", cursive;
-  font-optical-sizing: auto;
-  font-weight: weight;
-  font-style: normal;
+    font-family: "Playwrite AU NSW", cursive;
+    font-style: normal;
+}
+
+/* Custom Navbar */
+.custom-navbar {
+    background-color: var(--primary-color);
+    transition: background-color var(--transition-speed) ease;
+}
+
+.custom-navbar .logo-img {
+    border-radius: 50%;
+    border: 2px solid var(--white);
+    transition: transform var(--transition-speed) ease;
+}
+
+.custom-navbar .logo-img:hover {
+    transform: scale(1.05);
+}
+
+.custom-navbar .navbar-nav .nav-link {
+    color: var(--secondary-bg) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: all var(--transition-speed) ease;
+}
+
+.custom-navbar .navbar-nav .nav-link:hover,
+.custom-navbar .navbar-nav .nav-link:focus {
+    color: var(--white) !important;
+    background-color: var(--primary-hover);
+}
+
+/* Main Layout Offset for Fixed Navbar */
+.main-content {
+    padding-top: 110px; /* Space for the fixed navbar */
+}
+
+/* Section styling (Container overrides) */
+.section-home, section {
+    border-radius: 40px !important; /* Professional corner radius */
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+    scroll-margin-top: 115px; /* Evita que o menu fixo corte o título das seções */
+}
+
+.section-home:hover, section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.1) !important;
+}
+
+.paginas {
+    position: relative;
+    display: block;
+    text-align: center;
+    padding-bottom: 8px;
+}
+
+.paginas::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: var(--primary-color);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Tables Override */
+.custom-table {
+    border-color: var(--primary-hover);
+}
+
+.custom-table th.bg-primary-custom {
+    background-color: var(--primary-color) !important;
+    color: var(--white) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.custom-table th.bg-light-header {
+    background-color: var(--primary-hover) !important;
+    color: var(--white) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.custom-table td.campo_tabela {
+    background-color: rgba(188, 226, 239, 0.4) !important;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.custom-table tr:hover td.campo_tabela {
+    background-color: rgba(188, 226, 239, 0.7) !important;
+}
+
+/* Team Section */
+.membro-card {
+    transition: transform var(--transition-speed) ease;
+}
+
+.membro-card:hover {
+    transform: translateY(-5px);
+}
+
+.membro-img-wrapper {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 4px solid var(--secondary-bg);
+    transition: border-color var(--transition-speed) ease;
+}
+
+.membro-card:hover .membro-img-wrapper {
+    border-color: var(--primary-color);
+}
+
+.membro-card p {
+    font-size: 1.25rem;
+}
+
+.membro-card .badge {
+    font-size: 0.95rem;
+    padding: 6px 12px;
+}
+
+.member-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bg-info-custom {
+    background-color: var(--secondary-bg) !important;
+    color: var(--dark-accent) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* Homenagem Section */
+.main-homenagem-img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.border-info-custom {
+    border-color: var(--primary-color) !important;
+}
+
+.homenageada-card {
+    transition: all var(--transition-speed) ease;
+}
+
+.homenageada-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.08) !important;
+}
+
+.honor-img {
+    max-height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Contribua Section */
+.bg-primary-custom {
+    background-color: var(--primary-color) !important;
+}
+
+.text-primary-custom {
+    color: var(--primary-color) !important;
+}
+
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: 2px solid var(--primary-color);
+    transition: all var(--transition-speed) ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(2, 163, 217, 0.3);
+}
+
+.pix-copy-box {
+    user-select: all;
+    background-color: #f8f9fa;
+    border-style: dashed !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Contacts Section & Redes Sociais */
+.contacts-panel {
+    border-radius: 20px;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    border: none;
+    transition: all var(--transition-speed) ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #128C7E;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    color: white !important;
+}
+
+.btn-email {
+    background-color: var(--primary-color);
+    border: none;
+    transition: all var(--transition-speed) ease;
+}
+
+.btn-email:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(2, 163, 217, 0.3);
+    color: white !important;
+}
+
+/* Social Buttons */
+.btn-social-facebook {
+    width: 50px;
+    height: 50px;
+    background-color: #1877F2;
+    border: none;
+    transition: all var(--transition-speed) ease;
+}
+
+.btn-social-facebook:hover {
+    background-color: #0d6efd;
+    transform: scale(1.1);
+}
+
+.btn-social-instagram {
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    border: none;
+    transition: all var(--transition-speed) ease;
+}
+
+.btn-social-instagram:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(214, 41, 118, 0.3);
+}
+
+/* Footer styling */
+.footer-custom {
+    background-color: var(--primary-hover);
+}
+
+/* Utility Animations */
+.transition-hover {
+    transition: all var(--transition-speed) ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .main-content {
+        padding-top: 90px;
+    }
+    .custom-navbar .navbar-nav .nav-link {
+        text-align: center;
+        margin: 5px 0;
+        padding: 10px;
+    }
+}
+
+/* Scrollspy active navigation style */
+.custom-navbar .navbar-nav .nav-link.active {
+    color: var(--white) !important;
+    background-color: var(--primary-hover) !important;
+    font-weight: 700;
+}
+
+/* Accessibility Toolbar styles */
+.accessibility-controls .btn {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--secondary-bg);
+    font-weight: bold;
+    padding: 2px 8px;
+    font-size: 0.85rem;
+    transition: all var(--transition-speed) ease;
+}
+
+.accessibility-controls .btn:hover {
+    background-color: var(--primary-hover);
+    color: var(--white);
+    border-color: var(--white);
+}
+
+/* Scroll reveal effect */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================
+   THEME ALTO CONTRASTE (ACCESSIBILITY OVERRIDES)
+   ========================================== */
+.contrast-theme {
+    --primary-color: #ffff00 !important;
+    --primary-hover: #ffffff !important;
+    --secondary-bg: #000000 !important;
+    --dark-accent: #ffffff !important;
+    --white: #000000 !important;
+}
+
+.contrast-theme body {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+.contrast-theme .section-home,
+.contrast-theme section {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 3px solid #ffff00 !important;
+}
+
+.contrast-theme .custom-navbar {
+    background-color: #000000 !important;
+    border-bottom: 3px solid #ffff00 !important;
+}
+
+.contrast-theme .custom-navbar .navbar-nav .nav-link {
+    color: #ffff00 !important;
+}
+
+.contrast-theme .custom-navbar .navbar-nav .nav-link.active,
+.contrast-theme .custom-navbar .navbar-nav .nav-link:hover {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+}
+
+.contrast-theme .custom-table {
+    border-color: #ffff00 !important;
+}
+
+.contrast-theme .custom-table th.bg-primary-custom,
+.contrast-theme .custom-table th.bg-light-header {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border-color: #ffff00 !important;
+}
+
+.contrast-theme .custom-table td.campo_tabela {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border-color: #ffff00 !important;
+}
+
+.contrast-theme .bg-info-custom,
+.contrast-theme .badge {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+    border: 1px solid #ffff00 !important;
+}
+
+.contrast-theme .homenageada-card,
+.contrast-theme .donation-card,
+.contrast-theme .contacts-panel {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 2px solid #ffff00 !important;
+}
+
+.contrast-theme p,
+.contrast-theme h1,
+.contrast-theme h2,
+.contrast-theme h3,
+.contrast-theme h4,
+.contrast-theme span,
+.contrast-theme strong,
+.contrast-theme small {
+    color: #ffffff !important;
+}
+
+.contrast-theme .paginas::after {
+    background-color: #ffff00 !important;
+}
+
+.contrast-theme a {
+    color: #ffff00 !important;
+}
+
+.contrast-theme .btn-primary-custom,
+.contrast-theme #btn-copiar-pix {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+    border-color: #ffff00 !important;
+}
+
+.contrast-theme .btn-whatsapp,
+.contrast-theme .btn-email {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .btn-whatsapp:hover,
+.contrast-theme .btn-email:hover {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+}
+
+.contrast-theme .footer-custom {
+    background-color: #000000 !important;
+    border-top: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .accessibility-controls .btn {
+    border-color: #ffff00 !important;
+    color: #ffff00 !important;
+}
+
+.contrast-theme .accessibility-controls .btn:hover {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+}
+
+.contrast-theme .toast {
+    background-color: #000000 !important;
+    border: 2px solid #ffff00 !important;
+    color: #ffffff !important;
 }

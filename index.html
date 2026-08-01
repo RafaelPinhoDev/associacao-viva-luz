@@ -2,7 +2,13 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Associação Viva Luz</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@1,18..144,600&display=swap');
@@ -15,197 +21,306 @@
 </head>
 <body>
     <header>
-        <nav>
-            <a href="#home"><img src="img/logo.png" width="85" height="85" alt=""></a>
-            <ul>
-                <li><a href="#atividades">ATIVIDADES</a></li>
-                <li><a href="#equipe">EQUIPE</a></li>
-                <li><a href="#homenagem-id">HOMENAGEM</a></li>
-                <li><a href="#contribua">CONTRIBUA</a></li>
-                <li><a href="#contatos">CONTATOS</a></li>
-            </ul>
+        <!-- Navbar Bootstrap -->
+        <nav class="navbar navbar-expand-lg fixed-top shadow-sm custom-navbar">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#home">
+                    <img src="img/logo.png" width="70" height="70" alt="Associação Viva Luz Logo" class="logo-img me-2">
+                </a>
+                <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-center">
+                        <li class="nav-item"><a class="nav-link text-uppercase" href="#atividades">ATIVIDADES</a></li>
+                        <li class="nav-item"><a class="nav-link text-uppercase" href="#equipe">EQUIPE</a></li>
+                        <li class="nav-item"><a class="nav-link text-uppercase" href="#homenagem">HOMENAGEM</a></li>
+                        <li class="nav-item"><a class="nav-link text-uppercase" href="#contribua">CONTRIBUA</a></li>
+                        <li class="nav-item"><a class="nav-link text-uppercase" href="#contatos">CONTATOS</a></li>
+                    </ul>
+                    <!-- Painel de Acessibilidade -->
+                    <div class="d-flex align-items-center ms-lg-3 my-2 my-lg-0 accessibility-controls">
+                        <button class="btn btn-sm btn-outline-light me-1" id="btn-font-dec" title="Diminuir Fonte" aria-label="Diminuir Fonte">A-</button>
+                        <button class="btn btn-sm btn-outline-light me-1" id="btn-font-reset" title="Restaurar Fonte" aria-label="Restaurar Fonte">A</button>
+                        <button class="btn btn-sm btn-outline-light me-2" id="btn-font-inc" title="Aumentar Fonte" aria-label="Aumentar Fonte">A+</button>
+                        <button class="btn btn-sm btn-outline-light" id="btn-contrast" title="Alto Contraste" aria-label="Alto Contraste">
+                            <i class="bi bi-circle-half"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </nav>
     </header>
-    <div class="navpg" id="home"></div>
-    <main>
-        <article class="home">
-            <h1 class="paginas">HOME</h1>
-            <img src="img/imagem_home.png" alt="Foto dos integrantes e participantes do projeto na Brasital">
-            <h2>Mais que uma Associação, um Legado de Amor e Inclusão</h2>
-            <p>
-                Tudo começou com um grupo de mães movidas por um sonho em comum: construir um mundo onde seus filhos, jovens com múltiplas deficiências, não apenas coubessem, mas brilhassem. Da força desse amor que desafia limites, nasceu a Associação Viva Luz (AVL), uma entidade sem fins lucrativos que transforma vidas.
-                Nosso propósito é claro e profundo: iluminar o caminho para a inclusão social de pessoas com deficiência a partir dos 14 anos. Acreditamos que cada ser humano guarda dentro de si um potencial único. Nossa missão é oferecer as ferramentas para que todos descubram seu valor, suas habilidades e vozes próprias.
-                Por meio de oficinas de artesanato, música, dança e outras expressões, não ensinamos apenas técnicas; cultivamos a autoconfiança, a independência e a alegria de viver. Caminhamos lado a lado com cada indivíduo e sua família, assegurando que sigam seu ciclo de vida com a segurança e o apoio necessários para serem, simplesmente, felizes.
-            </p>
-            <div class="vazio"  id="atividades"></div>
+
+    <main class="main-content" id="home">
+        <!-- Home Section -->
+        <article class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white section-home reveal">
+            <h1 class="paginas text-center mb-5">HOME</h1>
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7 order-2 order-lg-1">
+                    <h2 class="text-center mb-4 lh-base fs-3">Mais que uma Associação, um Legado de Amor e Inclusão</h2>
+                    <p class="text-justify">
+                        Tudo começou com um grupo de mães movidas por um sonho em comum: construir um mundo onde seus filhos, jovens com múltiplas deficiências, não apenas coubessem, mas brilhassem. Da força desse amor que desafia limites, nasceu a Associação Viva Luz (AVL), uma entidade sem fins lucrativos que transforma vidas.
+                    </p>
+                    <p class="text-justify">
+                        Nosso propósito é claro e profundo: iluminar o caminho para a inclusão social de pessoas com deficiência a partir dos 14 anos. Acreditamos que cada ser humano guarda dentro de si um potencial único. Nossa missão é oferecer as ferramentas para que todos descubram seu valor, suas habilidades e vozes próprias.
+                    </p>
+                    <p class="text-justify">
+                        Por meio de oficinas de artesanato, música, dança e outras expressões, não ensinamos apenas técnicas; cultivamos a autoconfiança, a independência e a alegria de viver. Caminhamos lado a lado com cada indivíduo e sua família, assegurando que sigam seu ciclo de vida com a segurança e o apoio necessários para serem, simplesmente, felizes.
+                    </p>
+                </div>
+                <div class="col-lg-5 order-1 order-lg-2 text-center">
+                    <img src="img/imagem_home.png" class="img-fluid rounded-5 shadow-sm home-hero-img" alt="Foto dos integrantes e participantes do projeto na Brasital">
+                </div>
+            </div>
         </article>
-        <section>
-            <h2 class="paginas">ATIVIDADES</h2>
-            <table>
-                <tr>
-                    <th colspan="1"> </th>
-                    <th>Segunda-Feira</th>
-                    <th>Terça-Feira</th>
-                    <th>Quarta-Feira</th>
-                    <th>Quinta-Feira</th>
-                </tr>
-                <tr>
-                    <th class="programacao_tabela">Atividade</th>
-                    <td class="campo_tabela">Atividades Culturais <br> Capoeira</td>
-                    <td class="campo_tabela">Educação Física</td>
-                    <td class="campo_tabela">Música</td>
-                    <td class="campo_tabela">Artesanato <br> Dança</td>
-                </tr>
-                <tr>
-                    <th class="programacao_tabela">Professor</th>
-                    <td class="campo_tabela">Mestre Cabelo <br> (Jair Santos)</td>
-                    <td class="campo_tabela">Marcio Goes</td>
-                    <td class="campo_tabela">Fabio Bredolan</td>
-                    <td class="campo_tabela">Tânia Gomes <br> Beatriz Delic</td>
-                </tr>
-            </table>
-            <div class="vazio" id="equipe"></div>
-            
-        </section>
 
-        <section class="equipe">
-            <h2 class="paginas">EQUIPE</h2>
-            <div class="imagens_equipe">
-                <div class="membros">
-                    <img src="img/Membro_Rosana.png" alt="Mulher sorrindo, usando vestido azul e amarelo, posando em área externa com gramado, palmeira e estruturas urbanas ao fundo.">
-                    <p><b>Presidente: </b>Rosana Cleto</p>
-                </div>
-                <div class="membros">
-                    <img src="img/Membro_Ana.png" alt="Mulher sorridente em close, com cabelo castanho ondulado e brincos brilhantes, fotografada em ambiente externo à noite.">
-                    <p><b>Diretora: </b>Ana Cristina Casagrande</p>
-                </div>
-                <div class="membros">
-                    <img src="img/Membro_Kelly.png" alt="Mulher sorridente usando chapéu claro e vestido preto, posando ao ar livre em uma área com árvores">
-                    <p><b>Secretária: </b>Kelly Trujillo</p>
-                </div>
-                <div class="membros">
-                    <img src="img/Membro_Sandra.png" alt="Mulher sorrindo, usando vestido verde estampado, segurando uma bolsa e posando em área externa com cadeiras e vegetação ao fundo.">
-                    <p><b>Tesoureira: </b>Sandra Camargo</p>
-                </div>
-            </div>
-            <div class="vazio" id="homenagem-id"></div>
-        </section>
-        <section id="homenagem">
-
-            <h2 id="titulo-homenagem">HOMENAGEM</h2>
-        
-            <div id="homenagem-conteudo">
-        
-                <!-- TEXTO DA HOMENAGEM -->
-                <section id="sectionTextoHomenagem">
-                    <figure>
-                        <img src="img/imagemHomenagem.png"
-                             alt="Foto das integrantes do projeto recebendo honrarias na câmara dos deputados">
-                    </figure>
-        
-                    <p>
-                        Na sessão ordinária na terça-feira, dia 21 de 2023, a vereadora Dra. Cláudia Pedroso fez uma
-                        homenagem especial à Associação Viva Luz, que foi fundada em 10 de agosto de 2018.
-                        Desde então, a entidade tem feito um trabalho incrível promovendo a inclusão social e defendendo
-                        os direitos das pessoas com deficiência, sempre com muito respeito, empatia
-                        e solidariedade — valores essenciais para construirmos uma sociedade mais justa e igualitária.
-                    </p>
-        
-                    <p>
-                        Durante a sessão, a vereadora entregou a Moção de Congratulações nº 54/2023 para as
-                        representantes da associação: Rosana Rodrigues Gomes Cleto (diretora),
-                        Ana Cristina Pereira Raimondi (vice-diretora),
-                        Sandra Maria de Camargo (tesoureira) e
-                        Kelly Cristina de Moraes Trujillo (secretária).
-                    </p>
-        
-                    <p>
-                        <i>
-                            “É uma grande honra receber aqui pessoas com deficiência e essas mulheres incríveis que se dedicam de
-                            coração a atendê-las. As pessoas com deficiência precisam ser vistas, acolhidas e receber de todos
-                            nós um olhar de carinho, de compreensão e de atenção às suas necessidades”
-                        </i>
-                    </p>
-        
-                    <p id="fraseMotivadora">
-                        “A inclusão começa quando enxergamos o potencial antes da limitação.”
-                    </p>
-                </section>
-        
-                <!-- IMAGENS LATERAIS -->
-                <section id="sectionImagemLado">
-                    <figure>
-                        <img src="img/imagemKelly.png" alt="Foto de Kelly Cristina de Moraes Trujillo">
-                    </figure>
-                    <h4>Kelly Cristina de Moraes Trujillo</h4>
-        
-                    <figure>
-                        <img src="img/imagemSandra.png" alt="Foto de Sandra Maria de Camargo">
-                    </figure>
-                    <h4>Sandra Maria de Camargo</h4>
-                </section>
-        
+        <!-- Atividades Section -->
+        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="atividades">
+            <h2 class="paginas text-center mb-5">ATIVIDADES</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover align-middle text-center custom-table">
+                    <thead>
+                        <tr>
+                            <th scope="col" class="bg-primary-custom text-white"> </th>
+                            <th scope="col" class="bg-primary-custom text-white">Segunda-Feira</th>
+                            <th scope="col" class="bg-primary-custom text-white">Terça-Feira</th>
+                            <th scope="col" class="bg-primary-custom text-white">Quarta-Feira</th>
+                            <th scope="col" class="bg-primary-custom text-white">Quinta-Feira</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="bg-light-header">Atividade</th>
+                            <td class="campo_tabela">Atividades Culturais <br> Capoeira</td>
+                            <td class="campo_tabela">Educação Física</td>
+                            <td class="campo_tabela">Música</td>
+                            <td class="campo_tabela">Artesanato <br> Dança</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="bg-light-header">Professor</th>
+                            <td class="campo_tabela">Mestre Cabelo <br> <span class="text-muted">(Jair Santos)</span></td>
+                            <td class="campo_tabela">Marcio Goes</td>
+                            <td class="campo_tabela">Fabio Bredolan</td>
+                            <td class="campo_tabela">Tânia Gomes <br> Beatriz Delic</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </section>
-        
-<div class="espaco" id="contribua"></div>
-        <section>
-            <h2  class="paginas">CONTRIBUA</h2>
-            <p>Daqui à frente, você pode fazer parte de algo realmente transformador. A Associação Viva Luz acolhe jovens com múltiplas deficiências em São Roque (SP) e região, oferecendo oficinas de música, teatro, dança, culinária, atividades físicas e convivência — tudo com carinho, inclusão e respeito.
 
-Nossa missão é oferecer oportunidades de desenvolvimento humano, autonomia e pertencimento. Cada sorriso, cada conquista, cada momento vivido aqui é fruto da dedicação de voluntários, famílias e apoiadores — pessoas como você.
-
-Mas para seguir iluminando vidas precisamos do seu apoio.
-Quando você faz uma doação, está investindo em:
-
-Materiais e equipamentos para oficinas que despertam talentos.
-
-Transporte e acessibilidade para que nossos jovens participem com segurança.
-
-Alimentação e cuidados essenciais para que cada encontro seja pleno.
-
-A manutenção de um espaço onde a diversão, a criação e o convívio são motores de autoestima.
-
-Doe agora e acenda a faísca da esperança.
-Seja parte da nossa história. Seja parte da Viva Luz.
-A sua contribuição — pequena ou grande — gera impacto real e visível.
-Porque juntos somos mais. Porque juntos transformamos vidas.</p>
-                    <h3>Contribua escaneando o QRCODE abaixo</h3>
-                <div class="qrcode"><img class="qrcodeimg" src="img/doacao-1024.png" alt=""></div>
-                    <h3>Ou copie o código PIX</h3>
-                    <p class="pmeio">00020126360014BR.GOV.BCB.PIX0114+55119172774635204000053039865802BR5901N6001C62070503***63049D6D</p>
-            <div class="vazio" id="contatos"></div>
-        </section>
-        <section>
-            <h2 class="paginas">CONTATOS</h2>
-            <div class="container2">
-            <a href="https://www.facebook.com/viva.luz.2025?locale=pt_BR" target="_blank">
-                <img src="img/logo_facebook.png" alt="" class="facebook">
-                <p class="facebook"><b >Facebook</b></p>
-            </a>
-            <a href="https://www.instagram.com/associacaovivaluz/" target="_blank">
-                <img src="img/instagram_logo.png" alt="" class="instagram">
-                <p class="instagram"><b>Instagram</b></p>
-            </a>
-            </div>
-            <div class="vazio"></div>
-            <div class="container">
-                <img src="img/localizacao.png" alt="Card informativo da Associação Viva Luz com um grande ícone amarelo de marcador de localização ao lado. À esquerda, em fundo azul claro, estão os dados: “Onde estamos? Rua Pedro Vaz, 124, Centro – São Roque, CEP 18130-490, CNPJ 44.707.919/0001-95” e o telefone (11) 91727-7463. Logo abaixo, o horário de funcionamento: segunda a quinta-feira das 14h às 16h; sábados e domingos fechado. No topo, aparece o logotipo triangular da AVL sobre um mapa desfocado ao fundo.">
-            <form action="/enviar">
-                <label>Nome*: <input type="text" name="nome" required></label><br>
-                <label>E-mail*: <input type="email" name="email" required></label><br>
-                <label>Telefone: <input type="tel" name="telefone"></label><br>
-                <label>Mensagem*: <textarea name="mensagem" required></textarea></label><br>
-                <button type="submit">Enviar</button>
-            </form>
+        <!-- Equipe Section -->
+        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="equipe">
+            <h2 class="paginas text-center mb-5">EQUIPE</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-md-3 text-center">
+                    <div class="membro-card p-3">
+                        <div class="membro-img-wrapper mb-3 mx-auto">
+                            <img src="img/Membro_Rosana.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Rosana Cleto">
+                        </div>
+                        <p class="mb-1 text-primary-custom fw-bold">Rosana Cleto</p>
+                        <span class="badge bg-info-custom text-dark">Presidente</span>
+                    </div>
                 </div>
-            <div class="vazio"></div>
+                <div class="col-sm-6 col-md-3 text-center">
+                    <div class="membro-card p-3">
+                        <div class="membro-img-wrapper mb-3 mx-auto">
+                            <img src="img/Membro_Ana.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Ana Cristina Casagrande">
+                        </div>
+                        <p class="mb-1 text-primary-custom fw-bold">Ana Cristina Casagrande</p>
+                        <span class="badge bg-info-custom text-dark">Diretora</span>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-3 text-center">
+                    <div class="membro-card p-3">
+                        <div class="membro-img-wrapper mb-3 mx-auto">
+                            <img src="img/Membro_Kelly.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Kelly Trujillo">
+                        </div>
+                        <p class="mb-1 text-primary-custom fw-bold">Kelly Trujillo</p>
+                        <span class="badge bg-info-custom text-dark">Secretária</span>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-3 text-center">
+                    <div class="membro-card p-3">
+                        <div class="membro-img-wrapper mb-3 mx-auto">
+                            <img src="img/Membro_Sandra.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Sandra Camargo">
+                        </div>
+                        <p class="mb-1 text-primary-custom fw-bold">Sandra Camargo</p>
+                        <span class="badge bg-info-custom text-dark">Tesoureira</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Homenagem Section -->
+        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="homenagem">
+            <h2 class="paginas text-center mb-5">HOMENAGEM</h2>
+            <div class="row g-5 align-items-start">
+                <!-- Texto da Homenagem -->
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <img src="img/imagemHomenagem.png" class="img-fluid rounded-5 shadow-sm main-homenagem-img" alt="Foto das integrantes do projeto recebendo honrarias na câmara dos deputados">
+                    </div>
+                    <div class="homenagem-text px-md-3">
+                        <p class="text-justify">
+                            Na sessão ordinária na terça-feira, dia 21 de 2023, a vereadora Dra. Cláudia Pedroso fez uma
+                            homenagem especial à Associação Viva Luz, que foi fundada em 10 de agosto de 2018.
+                            Desde então, a entidade tem feito um trabalho incrível promovendo a inclusão social e defendendo
+                            os direitos das pessoas com deficiência, sempre com muito respeito, empatia
+                            e solidariedade — valores essenciais para construirmos uma sociedade mais justa e igualitária.
+                        </p>
+                        <p class="text-justify">
+                            Durante a sessão, a vereadora entregou a Moção de Congratulações nº 54/2023 para as
+                            representantes da associação: Rosana Rodrigues Gomes Cleto (diretora),
+                            Ana Cristina Pereira Raimondi (vice-diretora),
+                            Sandra Maria de Camargo (tesoureira) e
+                            Kelly Cristina de Moraes Trujillo (secretária).
+                        </p>
+                        <div class="border-start border-4 border-info-custom ps-3 my-4">
+                            <p class="fst-italic text-muted mb-0">
+                                “É uma grande honra receber aqui pessoas com deficiência e essas mulheres incríveis que se dedicam de
+                                coração a atendê-las. As pessoas com deficiência precisam ser vistas, acolhidas e receber de todos
+                                nós um olhar de carinho, de compreensão e de atenção às suas necessidades”
+                            </p>
+                        </div>
+                        <p id="fraseMotivadora" class="text-center fw-bold fs-5 mt-4 text-primary-custom">
+                            “A inclusão começa quando enxergamos o potencial antes da limitação.”
+                        </p>
+                    </div>
+                </div>
+                <!-- Imagens Laterais -->
+                <div class="col-lg-4 text-center">
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-12">
+                            <div class="homenageada-card p-3 bg-light rounded-4 shadow-sm border h-100">
+                                <img src="img/imagemKelly.png" class="img-fluid rounded-4 mb-3 honor-img shadow-sm" alt="Foto de Kelly Cristina de Moraes Trujillo">
+                                <h4 class="fs-6 m-0 fw-bold text-dark">Kelly Cristina de Moraes Trujillo</h4>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-12">
+                            <div class="homenageada-card p-3 bg-light rounded-4 shadow-sm border h-100">
+                                <img src="img/imagemSandra.png" class="img-fluid rounded-4 mb-3 honor-img shadow-sm" alt="Foto de Sandra Maria de Camargo">
+                                <h4 class="fs-6 m-0 fw-bold text-dark">Sandra Maria de Camargo</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contribua Section -->
+        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="contribua">
+            <h2 class="paginas text-center mb-5">CONTRIBUA</h2>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-7">
+                    <p class="text-justify mb-4">
+                        Daqui à frente, você pode fazer parte de algo realmente transformador. A Associação Viva Luz acolhe jovens com múltiplas deficiências em São Roque (SP) e região, oferecendo oficinas de música, teatro, dança, culinária, atividades físicas e convivência — tudo com carinho, inclusão e respeito.
+                    </p>
+                    <p class="text-justify mb-4">
+                        Nossa missão é oferecer oportunidades de desenvolvimento humano, autonomia e pertencimento. Cada sorriso, cada conquista, cada momento vivido aqui é fruto da dedicação de voluntários, famílias e apoiadores — pessoas como você.
+                    </p>
+                    <p class="text-justify mb-4 fw-bold">
+                        Mas para seguir iluminando vidas precisamos do seu apoio. Quando você faz uma doação, está investindo em:
+                    </p>
+                    <ul class="list-unstyled ps-3 border-start border-4 border-info-custom">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> Materiais e equipamentos para oficinas que despertam talentos.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> Transporte e acessibilidade para que nossos jovens participem com segurança.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> Alimentação e cuidados essenciais para que cada encontro seja pleno.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary-custom me-2"></i> A manutenção de um espaço onde a diversão, a criação e o convívio são motores de autoestima.</li>
+                    </ul>
+                    <p class="text-justify mt-4 fw-semibold text-primary-custom">
+                        Doe agora e acenda a faísca da esperança. Seja parte da nossa história. Seja parte da Viva Luz. A sua contribuição — pequena ou grande — gera impacto real e visível. Juntos transformamos vidas.
+                    </p>
+                </div>
+                <div class="col-lg-5">
+                    <div class="donation-card p-4 rounded-4 shadow-sm bg-light text-center border">
+                        <h3 class="fs-5 mb-3 fw-bold text-dark">Escaneie o QR Code abaixo</h3>
+                        <div class="qrcode-container mb-4">
+                            <img class="img-fluid rounded-4 shadow-sm border p-2 bg-white" src="img/doacao-1024.png" alt="QR Code PIX para doação" style="max-width: 220px;">
+                        </div>
+                        <h3 class="fs-5 mb-2 fw-bold text-dark">Ou copie a chave PIX</h3>
+                        <div class="pix-copy-box p-3 bg-white rounded-3 border mb-3 text-break shadow-inner" id="pix-key" style="font-family: monospace; font-size: 0.85rem;">00020126360014BR.GOV.BCB.PIX0114+55119172774635204000053039865802BR5901N6001C62070503***63049D6D</div>
+                        <button type="button" class="btn btn-primary-custom w-100 py-2 rounded-pill font-weight-bold shadow-sm" id="btn-copiar-pix">
+                            <i class="bi bi-clipboard"></i> Copiar Código PIX
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contatos Section -->
+        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="contatos">
+            <h2 class="paginas text-center mb-5">CONTATOS</h2>
+            <div class="row g-4 align-items-center justify-content-center">
+                <!-- Imagem informativa/Localização -->
+                <div class="col-lg-6 text-center">
+                    <img src="img/localizacao.png" class="img-fluid rounded-4 shadow-sm border" alt="Card informativo da Associação Viva Luz com dados: Rua Pedro Vaz, 124, Centro – São Roque, CEP 18130-490, CNPJ 44.707.919/0001-95 e o telefone (11) 91727-7463. Horário de funcionamento: segunda a quinta-feira das 14h às 16h.">
+                </div>
+                
+                <!-- Links Úteis e Redes Sociais -->
+                <div class="col-lg-6">
+                    <div class="contacts-panel p-4 rounded-4 bg-light border shadow-sm text-center">
+                        <h3 class="fs-4 mb-4 fw-bold text-dark text-center">Fale Conosco</h3>
+                        
+                        <!-- Lista de Canais -->
+                        <div class="d-flex flex-column gap-3 mb-4">
+                            <!-- WhatsApp Link -->
+                            <a href="https://wa.me/5511917277463?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Associa%C3%A7%C3%A3o%20Viva%20Luz" target="_blank" class="btn btn-whatsapp text-white d-flex align-items-center justify-content-center py-3 px-4 rounded-3 shadow-sm transition-hover">
+                                <i class="bi bi-whatsapp fs-3 me-3"></i>
+                                <div class="text-start">
+                                    <span class="d-block fw-bold fs-6">Chame no WhatsApp</span>
+                                    <small class="text-white-50">(11) 91727-7463</small>
+                                </div>
+                            </a>
+                            
+                            <!-- E-mail Link -->
+                            <a href="mailto:contato@associacaovivaluz.com.br" class="btn btn-email text-white d-flex align-items-center justify-content-center py-3 px-4 rounded-3 shadow-sm transition-hover">
+                                <i class="bi bi-envelope fs-3 me-3"></i>
+                                <div class="text-start">
+                                    <span class="d-block fw-bold fs-6">Envie um E-mail</span>
+                                    <small class="text-white-50">contato@associacaovivaluz.com.br</small>
+                                </div>
+                            </a>
+                        </div>
+                        
+                        <!-- Redes Sociais -->
+                        <h4 class="fs-6 mb-3 fw-bold text-secondary text-uppercase tracking-wider text-center">Nossas Redes Sociais</h4>
+                        <div class="d-flex gap-3 justify-content-center">
+                            <a href="https://www.facebook.com/viva.luz.2025?locale=pt_BR" target="_blank" class="btn btn-social-facebook p-0 rounded-circle shadow-sm d-flex align-items-center justify-content-center transition-hover" title="Facebook">
+                                <i class="bi bi-facebook fs-3 text-white"></i>
+                            </a>
+                            <a href="https://www.instagram.com/associacaovivaluz/" target="_blank" class="btn btn-social-instagram p-0 rounded-circle shadow-sm d-flex align-items-center justify-content-center transition-hover" title="Instagram">
+                                <i class="bi bi-instagram fs-3 text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <div class="informacoes_footer">
-        <small> &copy;COPYRIGHT 2025 - ASSOCIAÇÃO VIVA LUZ - AVL  </small>
+
+    <footer class="footer-custom py-4 mt-5">
+        <div class="container text-center">
+            <small class="text-white-50">&copy; COPYRIGHT 2025 - ASSOCIAÇÃO VIVA LUZ - AVL</small>
         </div>
     </footer>
+
+    <!-- Toast Container para Feedback do PIX -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+        <div id="pixToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center">
+                    <i class="bi bi-check-circle-fill me-2 fs-5"></i>
+                    <span>Código PIX copiado com sucesso! Obrigado por apoiar a Viva Luz.</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
 </body>
 </html>
