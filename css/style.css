@@ -36,6 +36,7 @@ h1 {
     font-weight: 600;
     font-style: italic;
     color: var(--primary-color);
+    font-size: 1.85rem; /* Mobile first size */
 }
 
 h2, h3 {
@@ -43,6 +44,7 @@ h2, h3 {
     font-weight: 600;
     font-style: italic;
     color: var(--primary-color);
+    font-size: 1.5rem; /* Mobile first size */
 }
 
 p {
@@ -85,6 +87,9 @@ p {
     font-size: 1.1rem;
     border-radius: 8px;
     transition: all var(--transition-speed) ease;
+    text-align: center;
+    margin: 5px 0;
+    padding: 10px;
 }
 
 .custom-navbar .navbar-nav .nav-link:hover,
@@ -95,15 +100,15 @@ p {
 
 /* Main Layout Offset for Fixed Navbar */
 .main-content {
-    padding-top: 110px; /* Space for the fixed navbar */
+    padding-top: 90px; /* Space for the fixed navbar on mobile by default */
 }
 
 /* Section styling (Container overrides) */
 .section-home, section {
-    border-radius: 40px !important; /* Professional corner radius */
+    border-radius: 24px !important; /* Mobile corner radius */
     border: 1px solid rgba(0,0,0,0.05);
     transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
-    scroll-margin-top: 115px; /* Evita que o menu fixo corte o título das seções */
+    scroll-margin-top: 95px; /* Evita que o menu fixo corte o título das seções no mobile */
 }
 
 .section-home:hover, section:hover {
@@ -116,7 +121,7 @@ p {
     max-width: 850px;
     width: 100%;
     height: auto;
-    border-radius: 30px !important;
+    border-radius: 16px !important; /* Mobile border radius */
     transition: transform var(--transition-speed) ease;
 }
 
@@ -333,6 +338,67 @@ p {
     box-shadow: 0 4px 12px rgba(214, 41, 118, 0.3);
 }
 
+/* Card Atividade Mobile Custom Styling (Matches desktop table aesthetic) */
+.card-atividade {
+    border: 2px solid var(--primary-hover) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    background-color: var(--white);
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+}
+
+.card-atividade:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.08) !important;
+}
+
+.card-atividade .card-header {
+    background-color: var(--primary-color) !important;
+    color: var(--white) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    border-bottom: 2px solid var(--primary-hover) !important;
+    padding: 8px 4px !important;
+}
+
+.card-atividade .card-body {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+}
+
+.card-atividade .block-atividade {
+    background-color: var(--white) !important;
+    padding: 12px 6px !important;
+    border-bottom: 2px solid var(--primary-hover) !important;
+}
+
+.card-atividade .block-professor {
+    background-color: rgba(188, 226, 239, 0.4) !important;
+    padding: 12px 6px !important;
+    flex-grow: 1 !important;
+}
+
+.card-atividade .label-titulo {
+    color: var(--primary-hover) !important;
+    font-family: "Elms Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 2px;
+}
+
+.card-atividade .conteudo-texto {
+    font-family: "Lora", serif;
+    font-weight: 600;
+    color: #333333;
+    display: inline-block;
+    line-height: 1.4;
+    font-size: 0.95rem;
+}
+
 /* Footer styling */
 .footer-custom {
     background-color: var(--primary-hover);
@@ -343,15 +409,82 @@ p {
     transition: all var(--transition-speed) ease;
 }
 
-/* Responsive adjustments */
-@media (max-width: 991.98px) {
-    .main-content {
-        padding-top: 90px;
+/* Responsive adjustments (Desktop / Tablet overrides - Mobile First) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
     }
+    h2, h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .main-content {
+        padding-top: 110px; /* Space for the desktop fixed navbar */
+    }
+    
+    .section-home, section {
+        border-radius: 40px !important; /* Desktop corner radius */
+        scroll-margin-top: 115px; /* Desktop offset */
+    }
+
+    .home-hero-img {
+        border-radius: 30px !important;
+    }
+
     .custom-navbar .navbar-nav .nav-link {
-        text-align: center;
-        margin: 5px 0;
-        padding: 10px;
+        text-align: left;
+        margin: 0;
+        padding: 8px 16px;
+    }
+}
+
+/* Custom Mobile Responsiveness Adjustments */
+@media (max-width: 991.98px) {
+    .section-home, section {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        max-width: calc(100% - 24px) !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .membro-img-wrapper {
+        width: 120px !important;
+        height: 120px !important;
+        border-width: 3px !important;
+    }
+    .membro-card p {
+        font-size: 0.95rem !important;
+    }
+    .membro-card .badge {
+        font-size: 0.75rem !important;
+        padding: 4px 8px !important;
+    }
+    .honor-img {
+        max-height: 120px !important;
+    }
+    .d-md-none .card:not(.card-atividade) .card-body {
+        padding: 12px 8px !important;
+        font-size: 0.8rem !important;
+    }
+    .card-atividade .block-atividade,
+    .card-atividade .block-professor {
+        padding: 8px 4px !important;
+    }
+    .card-atividade .label-titulo {
+        font-size: 0.72rem !important;
+    }
+    .card-atividade .conteudo-texto {
+        font-size: 0.82rem !important;
+    }
+    .d-md-none .card-header {
+        font-size: 0.85rem !important;
+        padding: 6px 4px !important;
+    }
+    .contacts-panel {
+        padding: 1.5rem 1rem !important;
     }
 }
 
@@ -454,10 +587,22 @@ p {
 
 .contrast-theme .homenageada-card,
 .contrast-theme .donation-card,
-.contrast-theme .contacts-panel {
+.contrast-theme .contacts-panel,
+.contrast-theme .card {
     background-color: #000000 !important;
     color: #ffffff !important;
     border: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .card-header {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border-bottom: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .card-body {
+    background-color: #000000 !important;
+    color: #ffffff !important;
 }
 
 .contrast-theme p,
@@ -517,5 +662,39 @@ p {
 .contrast-theme .toast {
     background-color: #000000 !important;
     border: 2px solid #ffff00 !important;
+    color: #ffffff !important;
+}
+
+/* High Contrast Override for Card Atividade */
+.contrast-theme .card-atividade {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border: 3px solid #ffff00 !important;
+}
+
+.contrast-theme .card-atividade .card-header {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border-bottom: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .card-atividade .card-body {
+    background-color: #000000 !important;
+}
+
+.contrast-theme .card-atividade .block-atividade {
+    background-color: #000000 !important;
+    border-bottom: 2px solid #ffff00 !important;
+}
+
+.contrast-theme .card-atividade .block-professor {
+    background-color: #000000 !important;
+}
+
+.contrast-theme .card-atividade .label-titulo {
+    color: #ffff00 !important;
+}
+
+.contrast-theme .card-atividade .conteudo-texto {
     color: #ffffff !important;
 }

@@ -9,7 +9,7 @@
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2.2">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@1,18..144,600&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@1,600&display=swap');
@@ -24,13 +24,25 @@
         <!-- Navbar Bootstrap -->
         <nav class="navbar navbar-expand-lg fixed-top shadow-sm custom-navbar">
             <div class="container">
-                <a class="navbar-brand d-flex align-items-center" href="#home">
+                <a class="navbar-brand d-flex align-items-center order-1" href="#home">
                     <img src="img/logo.png" width="70" height="70" alt="Associação Viva Luz Logo" class="logo-img me-2">
                 </a>
-                <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                
+                <!-- Painel de Acessibilidade (Sempre Visível) -->
+                <div class="d-flex align-items-center order-2 order-lg-3 ms-auto ms-lg-3 me-2 me-lg-0 accessibility-controls">
+                    <button class="btn btn-sm btn-outline-light me-1" id="btn-font-dec" title="Diminuir Fonte" aria-label="Diminuir Fonte">A-</button>
+                    <button class="btn btn-sm btn-outline-light me-1" id="btn-font-reset" title="Restaurar Fonte" aria-label="Restaurar Fonte">A</button>
+                    <button class="btn btn-sm btn-outline-light me-2" id="btn-font-inc" title="Aumentar Fonte" aria-label="Aumentar Fonte">A+</button>
+                    <button class="btn btn-sm btn-outline-light" id="btn-contrast" title="Alto Contraste" aria-label="Alto Contraste">
+                        <i class="bi bi-circle-half"></i>
+                    </button>
+                </div>
+
+                <button class="navbar-toggler border-0 text-white order-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                
+                <div class="collapse navbar-collapse order-4 order-lg-2 justify-content-end" id="navbarNav">
                     <ul class="navbar-nav align-items-center">
                         <li class="nav-item"><a class="nav-link text-uppercase" href="#atividades">ATIVIDADES</a></li>
                         <li class="nav-item"><a class="nav-link text-uppercase" href="#equipe">EQUIPE</a></li>
@@ -38,15 +50,6 @@
                         <li class="nav-item"><a class="nav-link text-uppercase" href="#contribua">CONTRIBUA</a></li>
                         <li class="nav-item"><a class="nav-link text-uppercase" href="#contatos">CONTATOS</a></li>
                     </ul>
-                    <!-- Painel de Acessibilidade -->
-                    <div class="d-flex align-items-center ms-lg-3 my-2 my-lg-0 accessibility-controls">
-                        <button class="btn btn-sm btn-outline-light me-1" id="btn-font-dec" title="Diminuir Fonte" aria-label="Diminuir Fonte">A-</button>
-                        <button class="btn btn-sm btn-outline-light me-1" id="btn-font-reset" title="Restaurar Fonte" aria-label="Restaurar Fonte">A</button>
-                        <button class="btn btn-sm btn-outline-light me-2" id="btn-font-inc" title="Aumentar Fonte" aria-label="Aumentar Fonte">A+</button>
-                        <button class="btn btn-sm btn-outline-light" id="btn-contrast" title="Alto Contraste" aria-label="Alto Contraste">
-                            <i class="bi bi-circle-half"></i>
-                        </button>
-                    </div>
                 </div>
             </div>
         </nav>
@@ -54,7 +57,7 @@
 
     <main class="main-content" id="home">
         <!-- Home Section -->
-        <article class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white section-home reveal">
+        <article class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white section-home reveal">
             <h1 class="paginas text-center mb-5">HOME</h1>
             
             <div class="text-center mb-5">
@@ -78,9 +81,10 @@
         </article>
 
         <!-- Atividades Section -->
-        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="atividades">
+        <section class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white reveal" id="atividades">
             <h2 class="paginas text-center mb-5">ATIVIDADES</h2>
-            <div class="table-responsive">
+            <!-- Tabela para telas médias e grandes -->
+            <div class="table-responsive d-none d-md-block">
                 <table class="table table-bordered table-hover align-middle text-center custom-table">
                     <thead>
                         <tr>
@@ -109,13 +113,89 @@
                     </tbody>
                 </table>
             </div>
+
+            <!-- Cards para dispositivos móveis (Mobile-First) -->
+            <div class="row g-3 d-md-none">
+                <!-- Segunda-Feira -->
+                <div class="col-6">
+                    <div class="card card-atividade h-100 shadow-sm">
+                        <div class="card-header text-white text-center py-2">
+                            Segunda-Feira
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="block-atividade">
+                                <span class="d-block label-titulo text-uppercase">Atividade</span>
+                                <span class="conteudo-texto">Atividades Culturais <br> Capoeira</span>
+                            </div>
+                            <div class="block-professor">
+                                <span class="d-block label-titulo text-uppercase">Professor</span>
+                                <span class="conteudo-texto">Mestre Cabelo <br> <span class="text-muted small" style="font-weight: normal;">(Jair Santos)</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Terça-Feira -->
+                <div class="col-6">
+                    <div class="card card-atividade h-100 shadow-sm">
+                        <div class="card-header text-white text-center py-2">
+                            Terça-Feira
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="block-atividade">
+                                <span class="d-block label-titulo text-uppercase">Atividade</span>
+                                <span class="conteudo-texto">Educação Física</span>
+                            </div>
+                            <div class="block-professor">
+                                <span class="d-block label-titulo text-uppercase">Professor</span>
+                                <span class="conteudo-texto">Marcio Goes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Quarta-Feira -->
+                <div class="col-6">
+                    <div class="card card-atividade h-100 shadow-sm">
+                        <div class="card-header text-white text-center py-2">
+                            Quarta-Feira
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="block-atividade">
+                                <span class="d-block label-titulo text-uppercase">Atividade</span>
+                                <span class="conteudo-texto">Música</span>
+                            </div>
+                            <div class="block-professor">
+                                <span class="d-block label-titulo text-uppercase">Professor</span>
+                                <span class="conteudo-texto">Fabio Bredolan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Quinta-Feira -->
+                <div class="col-6">
+                    <div class="card card-atividade h-100 shadow-sm">
+                        <div class="card-header text-white text-center py-2">
+                            Quinta-Feira
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="block-atividade">
+                                <span class="d-block label-titulo text-uppercase">Atividade</span>
+                                <span class="conteudo-texto">Artesanato <br> Dança</span>
+                            </div>
+                            <div class="block-professor">
+                                <span class="d-block label-titulo text-uppercase">Professor</span>
+                                <span class="conteudo-texto">Tânia Gomes <br> Beatriz Delic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- Equipe Section -->
-        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="equipe">
+        <section class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white reveal" id="equipe">
             <h2 class="paginas text-center mb-5">EQUIPE</h2>
             <div class="row g-4 justify-content-center">
-                <div class="col-sm-6 col-md-3 text-center">
+                <div class="col-6 col-md-3 text-center">
                     <div class="membro-card p-3">
                         <div class="membro-img-wrapper mb-3 mx-auto">
                             <img src="img/Membro_Rosana.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Rosana Cleto">
@@ -124,7 +204,7 @@
                         <span class="badge bg-info-custom text-dark">Presidente</span>
                     </div>
                 </div>
-                <div class="col-sm-6 col-md-3 text-center">
+                <div class="col-6 col-md-3 text-center">
                     <div class="membro-card p-3">
                         <div class="membro-img-wrapper mb-3 mx-auto">
                             <img src="img/Membro_Ana.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Ana Cristina Casagrande">
@@ -133,7 +213,7 @@
                         <span class="badge bg-info-custom text-dark">Diretora</span>
                     </div>
                 </div>
-                <div class="col-sm-6 col-md-3 text-center">
+                <div class="col-6 col-md-3 text-center">
                     <div class="membro-card p-3">
                         <div class="membro-img-wrapper mb-3 mx-auto">
                             <img src="img/Membro_Kelly.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Kelly Trujillo">
@@ -142,7 +222,7 @@
                         <span class="badge bg-info-custom text-dark">Secretária</span>
                     </div>
                 </div>
-                <div class="col-sm-6 col-md-3 text-center">
+                <div class="col-6 col-md-3 text-center">
                     <div class="membro-card p-3">
                         <div class="membro-img-wrapper mb-3 mx-auto">
                             <img src="img/Membro_Sandra.png" class="img-fluid rounded-circle shadow-sm member-img" alt="Sandra Camargo">
@@ -155,7 +235,7 @@
         </section>
 
         <!-- Homenagem Section -->
-        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="homenagem">
+        <section class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white reveal" id="homenagem">
             <h2 class="paginas text-center mb-5">HOMENAGEM</h2>
             <div class="row g-5 align-items-start">
                 <!-- Texto da Homenagem -->
@@ -193,13 +273,13 @@
                 <!-- Imagens Laterais -->
                 <div class="col-lg-4 text-center">
                     <div class="row g-4">
-                        <div class="col-sm-6 col-lg-12">
+                        <div class="col-6 col-lg-12">
                             <div class="homenageada-card p-3 bg-light rounded-4 shadow-sm border h-100">
                                 <img src="img/imagemKelly.png" class="img-fluid rounded-4 mb-3 honor-img shadow-sm" alt="Foto de Kelly Cristina de Moraes Trujillo">
                                 <h4 class="fs-6 m-0 fw-bold text-dark">Kelly Cristina de Moraes Trujillo</h4>
                             </div>
                         </div>
-                        <div class="col-sm-6 col-lg-12">
+                        <div class="col-6 col-lg-12">
                             <div class="homenageada-card p-3 bg-light rounded-4 shadow-sm border h-100">
                                 <img src="img/imagemSandra.png" class="img-fluid rounded-4 mb-3 honor-img shadow-sm" alt="Foto de Sandra Maria de Camargo">
                                 <h4 class="fs-6 m-0 fw-bold text-dark">Sandra Maria de Camargo</h4>
@@ -211,7 +291,7 @@
         </section>
 
         <!-- Contribua Section -->
-        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="contribua">
+        <section class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white reveal" id="contribua">
             <h2 class="paginas text-center mb-5">CONTRIBUA</h2>
             <div class="row g-5 align-items-center">
                 <div class="col-lg-7">
@@ -251,7 +331,7 @@
         </section>
 
         <!-- Contatos Section -->
-        <section class="container my-5 p-4 p-md-5 rounded-5 shadow bg-white reveal" id="contatos">
+        <section class="container my-4 my-md-5 p-3 p-md-5 rounded-4 shadow bg-white reveal" id="contatos">
             <h2 class="paginas text-center mb-5">CONTATOS</h2>
             <div class="row g-4 align-items-center justify-content-center">
                 <!-- Imagem informativa/Localização -->
@@ -268,20 +348,14 @@
                         <div class="d-flex flex-column gap-3 mb-4">
                             <!-- WhatsApp Link -->
                             <a href="https://wa.me/5511917277463?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Associa%C3%A7%C3%A3o%20Viva%20Luz" target="_blank" class="btn btn-whatsapp text-white d-flex align-items-center justify-content-center py-3 px-4 rounded-3 shadow-sm transition-hover">
-                                <i class="bi bi-whatsapp fs-3 me-3"></i>
-                                <div class="text-start">
-                                    <span class="d-block fw-bold fs-6">Chame no WhatsApp</span>
-                                    <small class="text-white-50">(11) 91727-7463</small>
-                                </div>
+                                <i class="bi bi-whatsapp fs-3 me-2"></i>
+                                <span class="fw-bold fs-5">Chame no WhatsApp</span>
                             </a>
                             
                             <!-- E-mail Link -->
                             <a href="mailto:contato@associacaovivaluz.com.br" class="btn btn-email text-white d-flex align-items-center justify-content-center py-3 px-4 rounded-3 shadow-sm transition-hover">
-                                <i class="bi bi-envelope fs-3 me-3"></i>
-                                <div class="text-start">
-                                    <span class="d-block fw-bold fs-6">Envie um E-mail</span>
-                                    <small class="text-white-50">contato@associacaovivaluz.com.br</small>
-                                </div>
+                                <i class="bi bi-envelope fs-3 me-2"></i>
+                                <span class="fw-bold fs-5">Envie um E-mail</span>
                             </a>
                         </div>
                         
