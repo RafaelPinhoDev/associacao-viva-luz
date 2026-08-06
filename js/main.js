@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function highlightNav() {
         let scrollPosition = window.scrollY || document.documentElement.scrollTop;
-        const offset = 160; // Altura da navbar + folga de detecção
+        const offset = window.innerWidth < 992 ? 120 : 160; // Altura da navbar + folga de detecção (dinâmico mobile vs desktop)
 
         sections.forEach(section => {
             const sectionTop = section.offsetTop - offset;
@@ -143,6 +143,21 @@ document.addEventListener('DOMContentLoaded', () => {
         // Fallback caso o navegador não suporte IntersectionObserver
         revealElements.forEach(element => {
             element.classList.add('active');
+        });
+    }
+
+    // ==========================================
+    // 4. FECHAMENTO AUTOMÁTICO DO MENU NO CELULAR
+    // ==========================================
+    const navbarCollapse = document.getElementById('navbarNav');
+    if (navbarCollapse) {
+        const bsCollapse = new bootstrap.Collapse(navbarCollapse, { toggle: false });
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navbarCollapse.classList.contains('show')) {
+                    bsCollapse.hide();
+                }
+            });
         });
     }
 });
