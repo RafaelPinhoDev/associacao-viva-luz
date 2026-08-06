@@ -78,7 +78,7 @@ O projeto foi refinado com diversas melhorias visuais, de acessibilidade e de ex
 
 ## 🌐 Link do Site
 
-🔗 Acesse o site:  https://rafaelpinhodev.github.io/associacao-viva-luz/
+🔗 Acesse o site: https://associacaovivaluz.vercel.app/
 
 
 ## 🔗 Conecte-se comigo    
